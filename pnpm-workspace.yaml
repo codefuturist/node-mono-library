@@ -18,4 +18,4 @@ catalog:
   # Linting & Formatting
   eslint: "^9.39.5"
   prettier: "^3.10.1"
-  eslint-config-prettier: "^10.1.8"
+  eslint-config-prettier: "^10.1.9"
